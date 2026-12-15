@@ -66,7 +66,7 @@ Welcome to my GitHub profile! I'm a Software Engineering student passionate abou
 ## 🌐 Connect With Me
 
 - 💼 **LinkedIn:** [Connect with me](https://linkedin.com/in/sosna-adugna-69354a441)
-- 🌍 **Portfolio:** [Visit my portfolio](https://sosna12.github.io/New-Portfolio/)
+- 🌍 **Portfolio:** [Visit my portfolio](https://sosna-portfolio.vercel.app)
 
 ---
 
